@@ -3,6 +3,7 @@
   "image": "mcr.microsoft.com/devcontainers/javascript-node:4-24",
   "remoteUser": "node",
   "workspaceFolder": "/workspaces/back-end-development-and-apis",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/back-end-development-and-apis,type=bind",
   "customizations": {
     "vscode": {
       "extensions": [
