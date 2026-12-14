@@ -66,3 +66,8 @@ console.log(os.cpus().length); // 2
 const path = require("path");
 const filePath = path.join(__dirname, "assets", "poem.txt");
 console.log(filePath);
+console.log(path.basename("poem.txt")); // last portion of a path (filename)
+console.log(path.dirname("poem.txt")); // directory portion of a path
+console.log(path.extname("poem.txt")); // file extension (including the dot)
+
+// Build a File Processor - Lesson 22
