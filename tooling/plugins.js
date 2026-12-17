@@ -31,7 +31,12 @@ pluginEvents.onProjectFinished = async (project) => {
       },
     );
 
+    console.log("HTTP status:", res.status);
+
     const r = await res.json();
+
+    console.log("Server response:", r);
+
     if (r.type === "error") {
       console.log({ tutorialId });
       console.error(r);
