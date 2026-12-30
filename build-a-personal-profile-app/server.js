@@ -6,10 +6,6 @@ app.get("/", (req, res) => {
   res.send("Welcome to Camper Bot's homepage!");
 });
 
-app.listen(3000, () => {
-  console.log("Server is running on port 3000");
-});
-
 app.get("/hobbies", (req, res) => {
   res.send("I cycle, go boating, and play guitar.");
 });
@@ -24,4 +20,8 @@ app.get("/api/profile", (req, res) => {
     hobbies: ["cycling", "boating", "guitar"],
     skills: ["JavaScript", "Node.js", "Express.js"],
   });
+});
+
+app.listen(3000, () => {
+  console.log(`Server is running on port ${port} hehe`);
 });
