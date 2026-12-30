@@ -4,10 +4,10 @@ const port = 3000;
 
 app.get("/path", (req, res) => {
   res.send(
-    " Welcome to the Random Joke Server! Visit /joke to get a random joke.",
+    "Welcome to the Random Joke Server! Visit /joke to get a random joke",
   );
 });
 
 app.listen(3000, () => {
-  console.log(`Server is running on port ${port}`);
+  console.log("Server is running on port 3000");
 });
