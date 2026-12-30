@@ -53,7 +53,7 @@
     "blockingTests": true,
     "breakOnFailure": true,
     "numberOfLessons": 1,
-    "completedDate": 1797551461994
+    "completedDate": 1797632270850
   },
   {
     "id": 4,
@@ -74,7 +74,7 @@
     "dashedName": "build-a-random-joke-app",
     "isIntegrated": false,
     "isPublic": true,
-    "currentLesson": 0,
+    "currentLesson": 4,
     "runTestsOnWatch": true,
     "seedEveryLesson": false,
     "isResetEnabled": false,
